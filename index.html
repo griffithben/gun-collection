@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Sale - Firearms & Ammo</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f0; color: #1a1a1a; line-height: 1.6; }
+.hero { background: #2c3e50; color: #fff; padding: 3rem 1rem; text-align: center; }
+.hero h1 { font-size: 2.2rem; font-weight: 600; letter-spacing: 1px; margin-bottom: 0.3rem; }
+.hero p { font-size: 1rem; color: #bdc3c7; }
+nav { background: #34495e; padding: 0.8rem 1rem; text-align: center; position: sticky; top: 0; z-index: 100; }
+nav a { color: #ecf0f1; text-decoration: none; margin: 0 1.2rem; font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+nav a:hover { color: #e74c3c; }
+.container { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; }
+.section-title { font-size: 1.6rem; font-weight: 600; color: #2c3e50; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 3px solid #c0392b; }
+.gun-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+.gun-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s, box-shadow 0.2s; }
+.gun-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+.gun-card img { width: 100%; height: 240px; object-fit: cover; background: #eee; }
+.gun-card .no-photo { width: 100%; height: 240px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #999; font-size: 0.9rem; }
+.gun-info { padding: 1.2rem; }
+.gun-info h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; color: #2c3e50; }
+.gun-info .price { font-size: 1.4rem; font-weight: 700; color: #c0392b; margin-bottom: 0.8rem; }
+.gun-details { font-size: 0.85rem; color: #555; }
+.gun-details .row { display: flex; justify-content: space-between; padding: 0.25rem 0; border-bottom: 1px solid #f0f0f0; }
+.gun-details .row:last-child { border-bottom: none; }
+.gun-details .label { font-weight: 600; color: #333; }
+.badge { display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 3px; margin-right: 0.3rem; margin-bottom: 0.3rem; }
+.badge-scope { background: #eaf2e3; color: #3d7a1a; }
+.badge-accessory { background: #e8f0fe; color: #1a5276; }
+.badge-discontinued { background: #fdf2e9; color: #b35900; }
+.ammo-table-wrap { overflow-x: auto; margin-bottom: 3rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+thead { background: #2c3e50; color: #fff; }
+th { padding: 0.8rem 1rem; text-align: left; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.5px; }
+td { padding: 0.7rem 1rem; font-size: 0.9rem; border-bottom: 1px solid #f0f0f0; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr:hover { background: #f0f0f0; }
+.in-stock { color: #27ae60; font-weight: 600; }
+.contact { background: #2c3e50; color: #fff; padding: 2.5rem 1rem; text-align: center; }
+.contact h2 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.contact a { color: #e74c3c; text-decoration: none; font-weight: 600; }
+.contact a:hover { text-decoration: underline; }
+.contact p { color: #bdc3c7; font-size: 0.9rem; margin-top: 0.5rem; }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.6rem; }
+  .gun-grid { grid-template-columns: 1fr; }
+  nav a { margin: 0 0.6rem; font-size: 0.85rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>PRIVATE SALE &mdash; FIREARMS &amp; AMMO</h1>
+  <p>Quality firearms &bull; Private collection</p>
+</div>
+
+<nav>
+  <a href="#guns">Firearms</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<h2 class="section-title" id="guns">Firearms For Sale</h2>
+<div class="gun-grid">
+
+  <div class="gun-card">
+    <img src="images/6.jpg" alt="Dan Wesson Commander Classic Bobtail">
+    <div class="gun-info">
+      <h3>Dan Wesson Commander Classic Bobtail</h3>
+      <div class="price">$1,380</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Semi-Automatic Pistol (1911)</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.45 ACP</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/9.jpg" alt="Springfield Armory EMP 9mm">
+    <div class="gun-info">
+      <h3>Springfield Armory EMP 9mm</h3>
+      <div class="price">$960</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Semi-Automatic Pistol (1911)</span></div>
+        <div class="row"><span class="label">Caliber</span><span>9mm</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-accessory">Factory Holster Set (OWB + IWB)</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/10.jpg" alt="Ed Brown Kobra Carry .45 ACP">
+    <div class="gun-info">
+      <h3>Ed Brown Kobra Carry .45 ACP</h3>
+      <div class="price">$2,700</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Semi-Automatic Pistol (1911)</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.45 ACP</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/11.jpg" alt="Wilson Combat CQB .45 ACP">
+    <div class="gun-info">
+      <h3>Wilson Combat CQB .45 ACP</h3>
+      <div class="price">$2,650</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Semi-Automatic Pistol (1911)</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.45 ACP</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/15.jpg" alt="Kimber Rimfire Target .17 HM2">
+    <div class="gun-info">
+      <h3>Kimber Rimfire Target .17 HM2</h3>
+      <div class="price">$750</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued (2005)</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Semi-Automatic Pistol (1911 .17 HM2)</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.17 HM2</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/3.jpg" alt="FX Impact 700mm">
+    <div class="gun-info">
+      <h3>FX Impact 700mm</h3>
+      <div class="price">$2,640</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Airgun</span></div>
+        <div class="row"><span class="label">Caliber</span><span>Multi-Cal (PCP)</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: MTC Optics Viper X Series Connect 3-12x32</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/5.jpg" alt="KalibrGun Cricket (Gen 1)">
+    <div class="gun-info">
+      <h3>KalibrGun Cricket (Gen 1)</h3>
+      <div class="price">$890</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>PCP Bullpup Airgun</span></div>
+        <div class="row"><span class="label">Caliber</span><span>PCP (Multi-Cal)</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: A1 Optic 6-24x50 SFE</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/4.jpg" alt="Winchester Model 70 .223 WSSM">
+    <div class="gun-info">
+      <h3>Winchester Model 70 .223 WSSM</h3>
+      <div class="price">$950</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued (2005)</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.223 WSSM</span></div>
+      </div>
+      <div style="margin-top:0.5rem">
+        <span class="badge badge-scope">Scope: Nikon Prostaff 3-9x40</span>
+        <span class="badge badge-accessory">Hard Rifle Case</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/16.jpg" alt="Cooper Firearms Model 21 Varminter .204 Ruger">
+    <div class="gun-info">
+      <h3>Cooper Firearms Model 21 Varminter .204 Ruger</h3>
+      <div class="price">$1,400</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.204 Ruger</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/20.jpg" alt="Cooper Arms Model 21 Phoenix .204 Ruger">
+    <div class="gun-info">
+      <h3>Cooper Arms Model 21 Phoenix .204 Ruger</h3>
+      <div class="price">$1,830</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.204 Ruger</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: Leupold VX-III 6.5-20x50 LR</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/21.jpg" alt="Cooper Arms Model 21 Varminter .221 Fireball">
+    <div class="gun-info">
+      <h3>Cooper Arms Model 21 Varminter .221 Fireball</h3>
+      <div class="price">$1,300</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.221 Fireball</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: Bushnell Elite 4200 4-16x50 w/Sunshade</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/22.jpg" alt="Ruger M77 Mark II All Weather Ultralight">
+    <div class="gun-info">
+      <h3>Ruger M77 Mark II All Weather Ultralight</h3>
+      <div class="price">$1,210</div>
+      <div style="margin-top:0.3rem"><span class="badge badge-discontinued">Discontinued (2002)</span></div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.204 Ruger</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: Mueller Tactical 8.5-25x44 AO</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/23.jpg" alt="Remington 700 SPS Stainless">
+    <div class="gun-info">
+      <h3>Remington 700 SPS Stainless</h3>
+      <div class="price">$1,190</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.300 SAUM</span></div>
+      </div>
+      <div style="margin-top:0.5rem">
+        <span class="badge badge-scope">Scope: Weaver T-10 (Fixed 10x)</span>
+        <span class="badge badge-accessory">Custom Milled Muzzle Brake</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/24.jpg" alt="Ruger 77/17 All Weather">
+    <div class="gun-info">
+      <h3>Ruger 77/17 All Weather</h3>
+      <div class="price">$1,070</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.17 HMR</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: BSA Sweet 17 3-12x40</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/25.jpg" alt="Cooper Firearms Model 57M Phoenix .22 LR">
+    <div class="gun-info">
+      <h3>Cooper Firearms Model 57M Phoenix .22 LR</h3>
+      <div class="price">$2,220</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.22 LR</span></div>
+      </div>
+      <div style="margin-top:0.5rem"><span class="badge badge-scope">Scope: Leupold FX-III 25x40</span></div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <img src="images/26.jpg" alt="Anschutz 1517 MPR">
+    <div class="gun-info">
+      <h3>Anschutz 1517 MPR</h3>
+      <div class="price">$910</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Bolt-Action Rifle</span></div>
+        <div class="row"><span class="label">Caliber</span><span>.17 HMR</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gun-card">
+    <div class="no-photo">Scope Only &mdash; No Photo</div>
+    <div class="gun-info">
+      <h3>Weaver T-36 36x40 AO Silver Fine X-Hair</h3>
+      <div class="price">$330</div>
+      <div class="gun-details">
+        <div class="row"><span class="label">Type</span><span>Scope Only</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+</div>
+
+<div class="contact" id="contact">
+  <h2>Interested? Get In Touch</h2>
+  <p>Contact: <a href="mailto:griffith.ben@gmail.com">griffith.ben@gmail.com</a></p>
+  <p>All sales are private party, face-to-face. Local pickup only.</p>
+</div>
+
+</body>
+</html>
